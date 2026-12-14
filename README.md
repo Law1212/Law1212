@@ -22,4 +22,4 @@ I'm GergÅ‘ Bakos, a Computer Science graduate from the University of KonstanzğŸ’
 ------
 
 
-Last Edited on: 28/01/2025
+Last Edited on: 14/12/2026
