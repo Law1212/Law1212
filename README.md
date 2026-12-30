@@ -9,7 +9,7 @@ I'm a Computer Science graduate from the University of Konstanz. I like turning 
 ## Featured projects
 
 ### 🚆 [MAV24](https://github.com/Law1212/MAV24)
-A live, bilingual map of the Hungarian railway with train positions, stops and formation views (formations currently use sample data).  
+A live, bilingual map of the Hungarian railway with train positions, stops and formation views.  
 `React` `Leaflet` `Express` `GTFS-Realtime`
 
 ### 📋 [TISZA Manifesto Tracker](https://github.com/Law1212/Tisza-Manifesto-Tracker)
